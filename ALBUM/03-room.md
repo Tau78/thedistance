@@ -217,10 +217,120 @@ One boy dared to play the game
 | V1 + Prechorus + Chorus | **Room Pt.1** (5125, stanza fredda, segnale) — sostituto o ibrido col canon |
 | V2 + *one boy* | **Room Pt.2** (1984 hit) · **First Ripples** (1983) · o taglio |
 
-### Ibrido suggerito (da rivedere)
+### Testo ibrido (canon + rock)
 
-Tenere dal **canon**: *decoded songs*, *bore*, *Major Tom* bridge, *we copy clear*  
-Tenere dal **rock**: *cold room*, *metal walls*, *Signal from the void* come hook alternativo
+Dal **canon**: *decoded songs*, *bore*, bridge *Major Tom*, *we copy clear*, strofa lifestyle, coro finale *songs*  
+Dal **rock**: *cold room*, *metal walls*, hook *Signal from the void* — senza strofa *1984 / one boy* (spostata su Pt.2 o First Ripples)
+
+#### Verse 1
+
+In a cold room where shadows hum  
+Four walls and a dial glowing low  
+Machines whisper, wires drum  
+Radio waves that ebb and flow  
+Decoded songs from a frequency lost in time  
+What is this signal? — we hear your voice burning bright
+
+#### Prechorus
+
+A voice that wakes when others sleep  
+Yet soft as a breeze through static clouds
+
+#### Chorus
+
+Signal from the void  
+It calls, it calls  
+We copy loud  
+We copy clear  
+Breaking through these metal walls  
+Through static hums  
+Through the bore's dull roar  
+We hear your truth  
+We feel you more
+
+#### Verse 2
+
+Your lifestyle  
+Your look  
+It speaks so loud  
+Through hooks and verses in the static clouds  
+A transmission sharp  
+Drifting from the past with ghostly ease
+
+#### Chorus
+
+*(ripete)*
+
+#### Bridge
+
+Signals bouncing off the dial's pale glow  
+Major Tom — where did he go?  
+We catch a call from the other side  
+Hoping it's still alive  
+A lost transmission's lonely ride
+
+#### Chorus (finale)
+
+Signal from the void  
+It calls, it calls  
+We copy loud  
+We copy clear  
+Your **songs** cut through these metal walls  
+Through static hums  
+Through the bore's dull roar  
+We hear your truth  
+We're listening for more
+
+#### Traduzione italiana (ibrido)
+
+**Strofa 1**  
+In una stanza fredda dove le ombre ronzano  
+Quattro muri e un quadrante che brilla piano  
+Macchine sussurrano, i fili tamburellano  
+Onde radio che salgono e scendono  
+Canzoni decodificate da una frequenza perduta nel tempo  
+Che segnale è questo? — sentiamo la tua voce che brilla intensa
+
+**Pre-ritornello**  
+Una voce che si sveglia quando gli altri dormono  
+Eppure morbida come una brezza tra nuvole statiche
+
+**Ritornello**  
+Segnale dal vuoto  
+Chiama, chiama  
+Copiamo forte  
+Copiamo chiaro  
+Squarciando questi muri di metallo  
+Attraverso ronzii statici  
+Attraverso il ruggito sordo del bore  
+Sentiamo la tua verità  
+Ti sentiamo di più
+
+**Strofa 2**  
+Il tuo stile di vita  
+Il tuo look  
+Parla così forte  
+Attraverso hook e strofe nelle nuvole statiche  
+Una trasmissione netta  
+Che deriva dal passato con agilità spettrale
+
+**Bridge**  
+Segnali che rimbalzano sul pallido bagliore del quadrante  
+Major Tom — dove sei finito?  
+Catturiamo una chiamata dall'altra parte  
+Sperando che sia ancora viva  
+Il viaggio solitario di una trasmissione perduta
+
+**Ritornello (finale)**  
+Segnale dal vuoto  
+Chiama, chiama  
+Copiamo forte  
+Copiamo chiaro  
+Le tue **canzoni** squarciano questi muri di metallo  
+Attraverso ronzii statici  
+Attraverso il ruggito sordo del bore  
+Sentiamo la tua verità  
+Ascoltiamo ancora
 
 ---
 
